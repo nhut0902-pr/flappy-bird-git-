@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Project 001</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-content">
+            <div id="ghost">
+                <div id="red">
+                    <div id="top0"></div>
+                    <div id="top1"></div>
+                    <div id="top2"></div>
+                    <div id="top3"></div>
+                    <div id="top4"></div>
+                    <div id="st0"></div>
+                    <div id="st1"></div>
+                    <div id="st2"></div>
+                    <div id="st3"></div>
+                    <div id="st4"></div>
+                    <div id="st5"></div>
+                    <div id="an1"></div>
+                    <div id="an2"></div>
+                    <div id="an3"></div>
+                    <div id="an4"></div>
+                    <div id="an5"></div>
+                    <div id="an6"></div>
+                    <div id="an7"></div>
+                    <div id="an8"></div>
+                    <div id="an9"></div>
+                    <div id="an10"></div>
+                    <div id="an11"></div>
+                    <div id="an12"></div>
+                    <div id="an13"></div>
+                    <div id="an14"></div>
+                    <div id="an15"></div>
+                    <div id="an16"></div>
+                    <div id="an17"></div>
+                    <div id="an18"></div>
+                    <div id="eye"></div>
+                    <div id="eye1"></div>
+                    <div id="pupil"></div>
+                    <div id="pupil1"></div>
+                </div>
+                <div id="shadow"></div>
+            </div>
+            <div class="loading-text">Đang tải trò chơi...</div>
+        </div>
+    </div>
+    
+    <div class="container" id="mainContainer" style="display: none;">
+        <div class="game-title">
+            <h1>FLAPPY BIRD</h1>
+        </div>
+        
+        <!-- New Theme Switch -->
+        <div class="switch">
+            <input type="checkbox" id="input">
+            <label for="input" class="slider round">
+                <div class="sun-moon">
+                    <svg id="moon-dot-1" class="moon-dot" viewBox="0 0 10 10">
+                        <circle cx="5" cy="5" r="5" />
+                    </svg>
+                    <svg id="moon-dot-2" class="moon-dot" viewBox="0 0 10 10">
+                        <circle cx="5" cy="5" r="5" />
+                    </svg>
+                    <svg id="moon-dot-3" class="moon-dot" viewBox="0 0 10 10">
+                        <circle cx="5" cy="5" r="5" />
+                    </svg>
+                    <svg id="light-ray-1" viewBox="0 0 100 100">
+                        <circle cx="50" cy="50" r="50" />
+                    </svg>
+                    <svg id="light-ray-2" viewBox="0 0 100 100">
+                        <circle cx="50" cy="50" r="50" />
+                    </svg>
+                    <svg id="light-ray-3" viewBox="0 0 100 100">
+                        <circle cx="50" cy="50" r="50" />
+                    </svg>
+                </div>
+                <div class="stars">
+                    <svg id="star-1" class="star" viewBox="0 0 100 100">
+                        <polygon points="50,0 61,35 98,35 68,57 79,91 50,70 21,91 32,57 2,35 39,35" />
+                    </svg>
+                    <svg id="star-2" class="star" viewBox="0 0 100 100">
+                        <polygon points="50,0 61,35 98,35 68,57 79,91 50,70 21,91 32,57 2,35 39,35" />
+                    </svg>
+                    <svg id="star-3" class="star" viewBox="0 0 100 100">
+                        <polygon points="50,0 61,35 98,35 68,57 79,91 50,70 21,91 32,57 2,35 39,35" />
+                    </svg>
+                    <svg id="star-4" class="star" viewBox="0 0 100 100">
+                        <polygon points="50,0 61,35 98,35 68,57 79,91 50,70 21,91 32,57 2,35 39,35" />
+                    </svg>
+                </div>
+                <div class="cloud-light" id="cloud-1">
+                    <path d="M35,5 Q40,0 45,5 Q50,0 55,5 Q60,10 55,15 Q60,20 55,25 Q50,30 45,25 Q40,30 35,25 Q30,20 35,15 Q30,10 35,5 Z" />
+                </div>
+                <div class="cloud-light" id="cloud-2">
+                    <path d="M15,5 Q20,0 25,5 Q30,0 35,5 Q40,10 35,15 Q40,20 35,25 Q30,30 25,25 Q20,30 15,25 Q10,20 15,15 Q10,10 15,5 Z" />
+                </div>
+                <div class="cloud-light" id="cloud-3">
+                    <path d="M25,5 Q30,0 35,5 Q40,0 45,5 Q50,10 45,15 Q50,20 45,25 Q40,30 35,25 Q30,30 25,25 Q20,20 25,15 Q20,10 25,5 Z" />
+                </div>
+                <div class="cloud-dark" id="cloud-4">
+                    <path d="M35,5 Q40,0 45,5 Q50,0 55,5 Q60,10 55,15 Q60,20 55,25 Q50,30 45,25 Q40,30 35,25 Q30,20 35,15 Q30,10 35,5 Z" />
+                </div>
+                <div class="cloud-dark" id="cloud-5">
+                    <path d="M15,5 Q20,0 25,5 Q30,0 35,5 Q40,10 35,15 Q40,20 35,25 Q30,30 25,25 Q20,30 15,25 Q10,20 15,15 Q10,10 15,5 Z" />
+                </div>
+                <div class="cloud-dark" id="cloud-6">
+                    <path d="M25,5 Q30,0 35,5 Q40,0 45,5 Q50,10 45,15 Q50,20 45,25 Q40,30 35,25 Q30,30 25,25 Q20,20 25,15 Q20,10 25,5 Z" />
+                </div>
+            </label>
+        </div>
+        
+        <div class="game-screen">
+            <canvas id="game" width="300" height="500"></canvas>
+            <p id="description" class="game-description">Nhấn 'phím cách' hoặc 'click chuột' để bắt đầu</p>
+        </div>
+        <div class="powered-by">
+            <p>Được phát triển bởi Nhutcoder</p>
+        </div>
+        <div class="share-container" style="display: none; text-align: center; margin-top: 20px;">
+            <button id="shareButton" class="share-button">Chia sẻ điểm số của bạn!</button>
+        </div>
+        <div style="text-align: center; margin-top: 20px;">
+            <a href="landing.html" style="color: #4CAF50; text-decoration: none; font-size: 1.2em;">Thông tin dự án</a>
+        </div>
+    </div>
+    <script src="main.js"></script>
+    <script>
+        // Theme switch functionality
+        const themeSwitch = document.getElementById('input');
+        
+        // Check for saved theme preference or respect OS preference
+        const savedTheme = localStorage.getItem('theme');
+        const prefersDarkScheme = window.matchMedia('(prefers-color-scheme: dark)');
+        
+        // Set initial theme
+        if (savedTheme === 'dark' || (!savedTheme && prefersDarkScheme.matches)) {
+            themeSwitch.checked = true;
+            document.body.classList.add('dark-theme');
+        }
+        
+        // Update theme when switch is toggled
+        themeSwitch.addEventListener('change', function() {
+            if (this.checked) {
+                document.body.classList.add('dark-theme');
+                localStorage.setItem('theme', 'dark');
+            } else {
+                document.body.classList.remove('dark-theme');
+                localStorage.setItem('theme', 'light');
+            }
+        });
+        
+        // Loading screen functionality
+        window.addEventListener('load', function() {
+            // Hide loading screen after 2-3 seconds
+            setTimeout(function() {
+                document.getElementById('loadingScreen').style.display = 'none';
+                document.getElementById('mainContainer').style.display = 'block';
+            }, 2500); // 2.5 seconds delay
+        });
+    </script>
+</body>
+</html>
