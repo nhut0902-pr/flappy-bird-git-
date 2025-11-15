@@ -108,3 +108,4 @@ https://noanonoa.github.io/flappy-bird/
 
 > Overall, I learned a lot of canvas tools and mechanics for JavaScript.  Re-creating this game was a lot of fun and good training for various JavaScript fundamentals such as loops, functions, if-else statements, arrays, objects, and concepts.# flappy-bird-f1
 # flappy-bird-f1
+# flappy-bird-git-
